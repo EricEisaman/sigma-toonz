@@ -5,6 +5,18 @@ class CommunityLibrary {
     // Initial community folders - hard coded for now
     this.communityFolders = [
       {
+        id: '1q3TJEpR1nBvZSL5mklMa1vnrw8jorhGo',
+        name: 'YOSHI LOVES DANCIN!!!',
+        description: 'A collection of cool toonz.',
+        tags: ['flex', 'math', 'tech', 'community', 'sigma scholars']
+      },
+      {
+        id: '1cG9RFlnZG9vkmeXlE9GLCmUvi5Ts9XQd',
+        name: 'REDEMPTION FOR VERITY!!!',
+        description: 'A collection of cool toonz.',
+        tags: ['flex', 'math', 'tech', 'community', 'sigma scholars']
+      },
+      {
         id: '1oGnBtJUKmR9glJ7HYApTtZ847TaNUPEk',
         name: 'CHARITY FOR VERITY!!!',
         description: 'A collection of cool toonz.',

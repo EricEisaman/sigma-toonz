@@ -5,6 +5,12 @@ class CommunityLibrary {
     // Initial community folders - hard coded for now
     this.communityFolders = [
       {
+        id: '1HVB7JtRUgOdGwvwv8SJzd-6RGT-p30OX',
+        name: 'KIRBY, YOSHI, PIKACHU',
+        description: 'A collection of cool toonz.',
+        tags: ['flex', 'math', 'tech', 'community', 'sigma scholars']
+      },
+      {
         id: '1q3TJEpR1nBvZSL5mklMa1vnrw8jorhGo',
         name: 'YOSHI LOVES DANCIN!!!',
         description: 'A collection of cool toonz.',
